@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+data.json
+data-before-backend-storage.json
+users.json
+server-backup.js
+server-before-backend-storage.js
+server.js.bak-issue-fix
+server.js.before-issue-save
+server.js.issue-backup
+*.bak
+.env
+.env.*
